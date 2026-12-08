@@ -1,14 +1,29 @@
 {
   "edition_date": "2026-12-08",
-  "updated_at": "2026-12-08T12:58:57.960447+06:00",
+  "updated_at": "2026-12-08T15:58:24.665629+06:00",
   "timezone": "Asia/Dhaka",
-  "count": 104,
+  "count": 106,
   "summary_mode": "Original headlines and publisher links; no AI summaries",
   "stories": [
     {
+      "title": "ড্রোন প্রবেশের ঘটনায় ভারতের কাছে ব্যাখ্যা দাবি বাংলাদেশের",
+      "url": "https://www.bbc.co.uk/bengali/live/c61wr27vdjlxt?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T09:58:20.990403+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e96/live/b304a190-f2df-11f1-9540-23dedee026a3.jpg",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "BBC বাংলা",
+          "url": "https://www.bbc.co.uk/bengali/live/c61wr27vdjlxt?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "id": "60fece6485f1",
+      "rank": 1
+    },
+    {
       "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন: আইএসপিআর",
       "url": "https://www.bbc.co.uk/bengali/live/cqwy038dn6n0t?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T06:58:53.044540+00:00",
+      "published": "2026-12-08T09:58:20.990403+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e620/live/bf1ccd30-f24f-11f1-99a1-253766e7ad8b.jpg",
       "category": "আন্তর্জাতিক",
       "sources": [
@@ -18,67 +33,1417 @@
         }
       ],
       "id": "279447289f93",
-      "rank": 1
+      "rank": 2
     },
     {
-      "title": "ভারতীয় ড্রোন অনুপ্রবেশ, জরুরি সংবাদ সম্মেলন ডেকেছে এনসিপি",
-      "url": "https://www.jagonews24.com/politics/news/1188089",
-      "published": "2026-12-08T06:57:23+00:00",
+      "title": "নিরাপত্তা বাহিনী জিম্মিদের অবস্থান সম্পর্কে অবগত আছে , তাঁরা কাছাকাছি অবস্থানে আছেন: সেনাবাহিনী",
+      "url": "https://www.prothomalo.com/bangladesh/district/gkhthk8qhs",
+      "published": "2026-12-08T09:53:59+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/xt75ou6u/c7f11257-0591-42da-97b9-6a136536f66b.jfif",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/gkhthk8qhs"
+        }
+      ],
+      "id": "c3ea0e3742e2",
+      "rank": 3
+    },
+    {
+      "title": "বড় চমকের ইঙ্গিত নিয়ে ঈদে থাকবে বিগ বাজেটের ‘নসিব’",
+      "url": "https://www.jagonews24.com/entertainment/news/1188174",
+      "published": "2026-12-08T09:53:07+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/entertainment/news/1188174"
+        }
+      ],
+      "id": "ba3f2bb767c0",
+      "rank": 4
+    },
+    {
+      "title": "কসবা সীমান্তে অবৈধ অনুপ্রবেশের সময় আটক ৫",
+      "url": "https://www.jagonews24.com/country/news/1188173",
+      "published": "2026-12-08T09:51:45+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188173"
+        }
+      ],
+      "id": "a43cd436efad",
+      "rank": 5
+    },
+    {
+      "title": "পাঁচ কিলোমিটার এলাকাজুড়ে গাঁজা চাষ!",
+      "url": "https://www.jagonews24.com/country/news/1188172",
+      "published": "2026-12-08T09:51:29+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188172"
+        }
+      ],
+      "id": "4daabd75103d",
+      "rank": 6
+    },
+    {
+      "title": "রোমান টেলিস্কোপের প্রকাশিত প্রথম ছবিগুলো দেখে নিন",
+      "url": "https://www.bigganchinta.com/space/5w53jej2a7",
+      "published": "2026-12-08T09:47:51+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/v5rb6spi/Cosmic-Cliffs.png",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.bigganchinta.com/space/5w53jej2a7"
+        }
+      ],
+      "id": "b3cb15c3a7bd",
+      "rank": 7
+    },
+    {
+      "title": "শীতের ভরা মৌসুমেও চড়া সবজি বাজার",
+      "url": "https://www.jagonews24.com/country/news/1188171",
+      "published": "2026-12-08T09:44:01+00:00",
+      "image": "",
+      "category": "অর্থনীতি",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188171"
+        }
+      ],
+      "id": "3b7e9360eca5",
+      "rank": 8
+    },
+    {
+      "title": "দুই দফা দাবিতে লালমনিরহাট-ঢাকা মহাসড়কের তিস্তা সেতু অবরোধ",
+      "url": "https://www.jagonews24.com/country/news/1188170",
+      "published": "2026-12-08T09:43:16+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188170"
+        }
+      ],
+      "id": "0a2c58f883b1",
+      "rank": 9
+    },
+    {
+      "title": "আকাশসীমায় ড্রোন: ভারতের ভারপ্রাপ্ত হাইকমিশনারকে তলব",
+      "url": "https://www.jagonews24.com/national/news/1188169",
+      "published": "2026-12-08T09:43:05+00:00",
       "image": "",
       "category": "আন্তর্জাতিক",
       "sources": [
         {
           "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/politics/news/1188089"
+          "url": "https://www.jagonews24.com/national/news/1188169"
         }
       ],
-      "id": "8a1700a3a86a",
-      "rank": 2
+      "id": "e0e79c3b61e6",
+      "rank": 10
     },
     {
-      "title": "হাসপাতালে ভর্তি সালমানের মা, শারীরিক অবস্থা এখন কেমন?",
-      "url": "https://www.jagonews24.com/entertainment/bollywood/1188088",
-      "published": "2026-12-08T06:50:59+00:00",
+      "title": "কর্মক্ষেত্রে নারী কর্মীর মূল্যায়ন কতটুকু হচ্ছে",
+      "url": "https://www.prothomalo.com/opinion/column/f7yqbiot1m",
+      "published": "2026-12-08T09:43:00+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2022-10/3ef68151-1051-45c4-998e-1376df11c563/tips.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/opinion/column/f7yqbiot1m"
+        }
+      ],
+      "id": "d76e0199316f",
+      "rank": 11
+    },
+    {
+      "title": "চুরি-মাদক ঠেকাতে রাতে পাহারায় নামছেন বগুড়ার ৪২ গ্রামের কৃষক",
+      "url": "https://www.prothomalo.com/bangladesh/district/ykzp0f8mgi",
+      "published": "2026-12-08T09:41:35+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/4uyy9pld/boguradh124220261208img20261208142752.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/ykzp0f8mgi"
+        }
+      ],
+      "id": "5c4bd30d8cb6",
+      "rank": 12
+    },
+    {
+      "title": "হাম উপসর্গে আরও সাতজনের মৃত্যু, হাসপাতালে ১১১৬",
+      "url": "https://www.jagonews24.com/health/news/1188167",
+      "published": "2026-12-08T09:38:23+00:00",
+      "image": "",
+      "category": "স্বাস্থ্য",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/health/news/1188167"
+        }
+      ],
+      "id": "d64bcbd2816a",
+      "rank": 13
+    },
+    {
+      "title": "সোনার মজুতে বিশ্বের শীর্ষ দেশ কোনগুলো?",
+      "url": "https://www.jagonews24.com/international/news/1188166",
+      "published": "2026-12-08T09:37:40+00:00",
+      "image": "",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/international/news/1188166"
+        }
+      ],
+      "id": "9bc02c9a506e",
+      "rank": 14
+    },
+    {
+      "title": "জনবল সংকটে খাগড়াছড়ি এলজিইডি, ১৮৯ পদের ১২৮টিই শূন্য",
+      "url": "https://www.jagonews24.com/country/news/1188165",
+      "published": "2026-12-08T09:37:26+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188165"
+        }
+      ],
+      "id": "641891b55e37",
+      "rank": 15
+    },
+    {
+      "title": "নভেম্বরে অর্থনীতিতে ফের নেতিবাচক প্রবণতা, কমেছে পিএমআই",
+      "url": "https://www.jagonews24.com/economy/news/1188164",
+      "published": "2026-12-08T09:34:34+00:00",
+      "image": "",
+      "category": "অর্থনীতি",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/economy/news/1188164"
+        }
+      ],
+      "id": "6cc76de9bf0a",
+      "rank": 16
+    },
+    {
+      "title": "ইরান যুদ্ধ শুরুর পর ৯ মার্কিন রণতরিতে ১৪ নাবিকের আত্মহত্যা",
+      "url": "https://www.prothomalo.com/video/international/effnfwsphu",
+      "published": "2026-12-08T09:34:07+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/z7fb9e0y/WN.jpg",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/video/international/effnfwsphu"
+        }
+      ],
+      "id": "4bcacece5db6",
+      "rank": 17
+    },
+    {
+      "title": "ন্যাশনাল ব্যাংকে অফিসার নিয়োগ, কর্মস্থল ঢাকা",
+      "url": "https://www.jagonews24.com/jago-jobs/news/1188162",
+      "published": "2026-12-08T09:33:07+00:00",
+      "image": "",
+      "category": "অর্থনীতি",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1188162"
+        }
+      ],
+      "id": "425a1f3f33a7",
+      "rank": 18
+    },
+    {
+      "title": "সন্ত্রাসীদের বিরুদ্ধে অভিযানে সাধারণ নাগরিকদের আতঙ্কিত হওয়ার কারণ নেই",
+      "url": "https://www.jagonews24.com/country/news/1188160",
+      "published": "2026-12-08T09:32:33+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188160"
+        }
+      ],
+      "id": "28328bc8c00c",
+      "rank": 19
+    },
+    {
+      "title": "শিশুদের সোশ্যাল মিডিয়া ব্যবহারে লাগাম টানছে যুক্তরাজ্য",
+      "url": "https://www.jagonews24.com/international/news/1188158",
+      "published": "2026-12-08T09:26:41+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/international/news/1188158"
+        }
+      ],
+      "id": "7d16264e4af4",
+      "rank": 20
+    },
+    {
+      "title": "ভারতের ভারপ্রাপ্ত হাইকমিশনারকে তলব",
+      "url": "https://www.prothomalo.com/bangladesh/q2rxcgeump",
+      "published": "2026-12-08T09:25:03+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-03/xagp7a39/Untitled-1.jpg",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/q2rxcgeump"
+        }
+      ],
+      "id": "1ff9d50dad07",
+      "rank": 21
+    },
+    {
+      "title": "ডায়াবেটিসে কিডনি সুস্থ আছে কি না জানবেন যেভাবে",
+      "url": "https://www.jagonews24.com/lifestyle/news/1188157",
+      "published": "2026-12-08T09:23:54+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/lifestyle/news/1188157"
+        }
+      ],
+      "id": "f070073c7dc7",
+      "rank": 22
+    },
+    {
+      "title": "মাইকেল জ্যাকসনের সেই লাল জ্যাকেটের দাম ১৩৩ কোটি টাকা",
+      "url": "https://www.jagonews24.com/entertainment/news/1188156",
+      "published": "2026-12-08T09:22:32+00:00",
+      "image": "",
+      "category": "অর্থনীতি",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/entertainment/news/1188156"
+        }
+      ],
+      "id": "5391df27aba5",
+      "rank": 23
+    },
+    {
+      "title": "রাডার যেভাবে আবহাওয়ার পরিস্থিতি বুঝতে সাহায্য করে",
+      "url": "https://www.prothomalo.com/technology/p1y1fnt6bi",
+      "published": "2026-12-08T09:21:50+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/kjqe4k3q/radar.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/technology/p1y1fnt6bi"
+        }
+      ],
+      "id": "fcd7458fa2ca",
+      "rank": 24
+    },
+    {
+      "title": "‘অবসরের পর একদিন বলব’ বিশ্বকাপ ফাইনাল নিয়ে এমি মার্টিনেজ",
+      "url": "https://www.jagonews24.com/sports/football/1188154",
+      "published": "2026-12-08T09:21:41+00:00",
+      "image": "",
+      "category": "খেলা",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/sports/football/1188154"
+        }
+      ],
+      "id": "1bfa000fba68",
+      "rank": 25
+    },
+    {
+      "title": "ভারতীয় ড্রোন প্রবেশ উদ্বেগজনক, কঠোর রাষ্ট্রীয় পদক্ষেপ নিতে হবে",
+      "url": "https://www.jagonews24.com/politics/news/1188153",
+      "published": "2026-12-08T09:19:27+00:00",
+      "image": "",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/politics/news/1188153"
+        }
+      ],
+      "id": "3db432e420f5",
+      "rank": 26
+    },
+    {
+      "title": "চেম্বারে ডাক্তারের কথা শুনে লিখে দেয় এআই",
+      "url": "https://www.prothomalo.com/technology/artificial-intelligence/6890l3xibe",
+      "published": "2026-12-08T09:18:04+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/1t1vsjoo/DailyAI060.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/technology/artificial-intelligence/6890l3xibe"
+        }
+      ],
+      "id": "995c65bc589e",
+      "rank": 27
+    },
+    {
+      "title": "শেষ চিঠি",
+      "url": "https://www.bondhushava.com/writings/0o10bj52ai",
+      "published": "2026-12-08T09:18:03+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/1pkej8vs/Tender-Watercolor-Reunion-Hug.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.bondhushava.com/writings/0o10bj52ai"
+        }
+      ],
+      "id": "32205a5c5965",
+      "rank": 28
+    },
+    {
+      "title": "চীনের ভান্ডারে আড়াই হাজার টন সোনা, ফ্রান্স ও ইতালিকে পেছনে ফেলে চতুর্থ সর্বোচ্চ সোনা মজুতকারী দেশ",
+      "url": "https://www.prothomalo.com/business/world-business/g699t67fg3",
+      "published": "2026-12-08T09:17:44+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2024-06/88a6efa2-d7ef-45ee-8bf1-34bb66cade1e/Gold.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/world-business/g699t67fg3"
+        }
+      ],
+      "id": "8184c87a09fa",
+      "rank": 29
+    },
+    {
+      "title": "নজরুল বিশ্ববিদ্যালয়ে প্রথমবার চালু হচ্ছে ফার্মেসি বিভাগ, আসন ৩০",
+      "url": "https://www.jagonews24.com/campus/news/1188152",
+      "published": "2026-12-08T09:17:31+00:00",
       "image": "",
       "category": "শিক্ষা",
       "sources": [
         {
           "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/entertainment/bollywood/1188088"
+          "url": "https://www.jagonews24.com/campus/news/1188152"
         }
       ],
-      "id": "2cbccf4b37ed",
-      "rank": 3
+      "id": "c431b51a2963",
+      "rank": 30
     },
     {
-      "title": "গাজায় গণহত্যা চালিয়েছে ইসরায়েল: ইহুদি মার্কিন আইনপ্রণেতা",
-      "url": "https://www.jagonews24.com/international/news/1188086",
-      "published": "2026-12-08T06:46:44+00:00",
+      "title": "স্কয়ার ফুডে চাকরির সুযোগ, আবেদন অনলাইনে",
+      "url": "https://www.jagonews24.com/jago-jobs/news/1188151",
+      "published": "2026-12-08T09:13:14+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1188151"
+        }
+      ],
+      "id": "f3cfdd2e082a",
+      "rank": 31
+    },
+    {
+      "title": "পার্বত্য চট্টগ্রামের সব অবৈধ ইটভাটা বন্ধে হাইকোর্টের নির্দেশ",
+      "url": "https://www.jagonews24.com/law-courts/news/1188150",
+      "published": "2026-12-08T09:13:05+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/law-courts/news/1188150"
+        }
+      ],
+      "id": "ceee72e5f63c",
+      "rank": 32
+    },
+    {
+      "title": "ধর্ষণের ঘটনায় জন্ম নেওয়া শিশুকেও ক্ষতিপূরণ দিতে হবে",
+      "url": "https://www.jagonews24.com/international/news/1188149",
+      "published": "2026-12-08T09:12:30+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/international/news/1188149"
+        }
+      ],
+      "id": "0e2bd2ff7ff3",
+      "rank": 33
+    },
+    {
+      "title": "আকাশে যুদ্ধবিমানের শ্বাসরুদ্ধকর কসরত, এয়ারশো চায়না শুরু",
+      "url": "https://www.prothomalo.com/video/international/brc3w1k2i8",
+      "published": "2026-12-08T09:11:27+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/9phjewqs/china-ari-show.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/video/international/brc3w1k2i8"
+        }
+      ],
+      "id": "a128a1c3c9bc",
+      "rank": 34
+    },
+    {
+      "title": "দুই মাসে সড়কে ঝরলো ৮৭৪ প্রাণ, প্রতিদিন গড়ে মৃত্যু ১৪ জনের",
+      "url": "https://www.jagonews24.com/national/news/1188148",
+      "published": "2026-12-08T09:10:28+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188148"
+        }
+      ],
+      "id": "f601ba25cd64",
+      "rank": 35
+    },
+    {
+      "title": "৮ প্রকল্পের অনুমোদন দিলো একনেক, ব্যয় ৭২ হাজার ৭৪৫ কোটি টাকা",
+      "url": "https://www.jagonews24.com/national/news/1188147",
+      "published": "2026-12-08T09:10:25+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188147"
+        }
+      ],
+      "id": "388fb3a85d63",
+      "rank": 36
+    },
+    {
+      "title": "বিচার বিভাগে জালিয়াতি বন্ধে শতভাগ অটোমেশন চালুর প্রস্তাব",
+      "url": "https://www.jagonews24.com/law-courts/news/1188146",
+      "published": "2026-12-08T09:09:10+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/law-courts/news/1188146"
+        }
+      ],
+      "id": "b7592db07b16",
+      "rank": 37
+    },
+    {
+      "title": "পরিচয় মিলেছে তুরাগ নদে ভেসে ওঠা পাঁচ মরদেহের",
+      "url": "https://www.jagonews24.com/country/news/1188145",
+      "published": "2026-12-08T09:08:07+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188145"
+        }
+      ],
+      "id": "898a2b8e1e7c",
+      "rank": 38
+    },
+    {
+      "title": "অসদাচরণের দায়ে কারা অফিস সহকারীর পদাবনতি বহাল",
+      "url": "https://www.jagonews24.com/national/news/1188144",
+      "published": "2026-12-08T09:04:56+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188144"
+        }
+      ],
+      "id": "7cc9b2767b95",
+      "rank": 39
+    },
+    {
+      "title": "নান্দাইলে সংঘবদ্ধ ধর্ষণের পর নারীকে হত্যা, গ্রেফতার ৪",
+      "url": "https://www.jagonews24.com/country/news/1188143",
+      "published": "2026-12-08T09:02:30+00:00",
+      "image": "",
+      "category": "অপরাধ",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188143"
+        }
+      ],
+      "id": "112f23fbc56b",
+      "rank": 40
+    },
+    {
+      "title": "পশ্চিমবঙ্গে শীতের দাপট, ঘন কুয়াশায় ঢাকল জলপাইগুড়ি",
+      "url": "https://www.jagonews24.com/international/news/1188142",
+      "published": "2026-12-08T09:01:10+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/international/news/1188142"
+        }
+      ],
+      "id": "3e075548c200",
+      "rank": 41
+    },
+    {
+      "title": "এক ভারতীয় দালাল বাংলাদেশের রাষ্ট্রীয় ক্ষমতায় ছিল: ছাত্রদল সভাপতি",
+      "url": "https://www.jagonews24.com/politics/news/1188141",
+      "published": "2026-12-08T09:00:50+00:00",
+      "image": "",
+      "category": "রাজনীতি",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/politics/news/1188141"
+        }
+      ],
+      "id": "788bd3617cea",
+      "rank": 42
+    },
+    {
+      "title": "‘হোটেল ক্যালিফোর্নিয়া’ যে হোটেল থেকে বেরোনোর পথ নেই",
+      "url": "https://www.prothomalo.com/entertainment/song/gv1fo9ccxl",
+      "published": "2026-12-08T09:00:00+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/19euxz00/3920.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/entertainment/song/gv1fo9ccxl"
+        }
+      ],
+      "id": "7f81c10ff941",
+      "rank": 43
+    },
+    {
+      "title": "নরসিংদী জেলা কারাগারের সাবেক ডিপ্লোমা নার্সের চাকরিচ্যুতির আদেশ বহাল",
+      "url": "https://www.jagonews24.com/national/news/1188140",
+      "published": "2026-12-08T08:59:46+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188140"
+        }
+      ],
+      "id": "acac66ae0171",
+      "rank": 44
+    },
+    {
+      "title": "পরাজিত শক্তি সীমান্তে অস্থিতিশীলতা তৈরির চেষ্টা করছে: রিজভী",
+      "url": "https://www.jagonews24.com/politics/news/1188139",
+      "published": "2026-12-08T08:59:35+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/politics/news/1188139"
+        }
+      ],
+      "id": "b01f3ece5ec0",
+      "rank": 45
+    },
+    {
+      "title": "যাকে দেখে নায়িকা হয়েছেন অপু বিশ্বাস, কে সেই মহারানী?",
+      "url": "https://www.jagonews24.com/entertainment/news/1188138",
+      "published": "2026-12-08T08:58:59+00:00",
       "image": "",
       "category": "আন্তর্জাতিক",
       "sources": [
         {
           "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/international/news/1188086"
+          "url": "https://www.jagonews24.com/entertainment/news/1188138"
         }
       ],
-      "id": "63688cec220b",
-      "rank": 4
+      "id": "b0b078e8ac53",
+      "rank": 46
     },
     {
-      "title": "ফের ভারতীয় ড্রোনের অনুপ্রবেশ হলে ‘অনেক কিছুই হতে পারে’",
-      "url": "https://www.jagonews24.com/national/news/1188085",
-      "published": "2026-12-08T06:45:26+00:00",
+      "title": "কনে সেজেই চলেছেন নাটকের লক্ষীমন্ত বউ, ভক্তদের প্রশ্ন বিয়ে কবে",
+      "url": "https://www.haal.fashion/celeb/look/gtj5yf1l5n",
+      "published": "2026-12-08T08:57:44+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/sf06quqg/keya23563357.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.haal.fashion/celeb/look/gtj5yf1l5n"
+        }
+      ],
+      "id": "4cff724a6d72",
+      "rank": 47
+    },
+    {
+      "title": "রোনালদোর ৯৮৮ গোল আর ওজিলের সেই আক্ষেপ: দোহায় দুই বন্ধুর পুনর্মিলন",
+      "url": "https://www.prothomalo.com/sports/football/y7ng4gnso5",
+      "published": "2026-12-08T08:57:42+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/sbfbrsoh/igexport-Dgp71LZgjZD.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/football/y7ng4gnso5"
+        }
+      ],
+      "id": "b617a0202752",
+      "rank": 48
+    },
+    {
+      "title": "ওয়েবসাইটের ত্রুটিতে তথ্যে ভুল, সংশোধনে ফি আরোপে ক্ষোভ শিক্ষার্থীদের",
+      "url": "https://www.jagonews24.com/campus/news/1188137",
+      "published": "2026-12-08T08:57:21+00:00",
+      "image": "",
+      "category": "শিক্ষা",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/campus/news/1188137"
+        }
+      ],
+      "id": "9d4ed39f35a1",
+      "rank": 49
+    },
+    {
+      "title": "চার দিনের জ্বরেই মায়ের মৃত্যু, মাকে ডাকছে আর কাঁদছে আট বছরের সতীর্থ",
+      "url": "https://www.prothomalo.com/bangladesh/district/t048ly7amv",
+      "published": "2026-12-08T08:57:01+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/ydst5y62/Death-1.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/t048ly7amv"
+        }
+      ],
+      "id": "dcb05d2547d6",
+      "rank": 50
+    },
+    {
+      "title": "পার্বত্য চট্টগ্রামে গভীর বন ও কার্বন মজুত কমেছে",
+      "url": "https://www.prothomalo.com/bangladesh/environment/e9b52wyn4z",
+      "published": "2026-12-08T08:55:26+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/iowmujrd/Untitled-5.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/environment/e9b52wyn4z"
+        }
+      ],
+      "id": "107608ca56d1",
+      "rank": 51
+    },
+    {
+      "title": "বিশ্ববাজারে আজ সোনার আউন্স কত?",
+      "url": "https://www.jagonews24.com/international/news/1188135",
+      "published": "2026-12-08T08:49:59+00:00",
+      "image": "",
+      "category": "অর্থনীতি",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/international/news/1188135"
+        }
+      ],
+      "id": "f77d1438d43f",
+      "rank": 52
+    },
+    {
+      "title": "শেখ হাসিনার দেশে ফেরার পরিকল্পনা নিয়ে ভারত সরকার কিছু জানে না: বিক্রম মিশ্রি",
+      "url": "https://www.prothomalo.com/world/india/va989yf9zs",
+      "published": "2026-12-08T08:45:36+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/0tx06quo/Vikram-Misri.jpg",
+      "category": "রাজনীতি",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/india/va989yf9zs"
+        }
+      ],
+      "id": "1907ab4dadc6",
+      "rank": 53
+    },
+    {
+      "title": "বেনাপোলে যন্ত্রাংশ বলে শাড়ি-থ্রিপিসের চালান, ৩ কোটি টাকার পণ্য আটক",
+      "url": "https://www.jagonews24.com/country/news/1188133",
+      "published": "2026-12-08T08:45:17+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188133"
+        }
+      ],
+      "id": "d328e80bec85",
+      "rank": 54
+    },
+    {
+      "title": "কুরিয়ারে চোরাচালান, ২ কোটি ৮২ লাখ টাকার পণ্য ও যানবাহন জব্দ",
+      "url": "https://www.jagonews24.com/economy/news/1188132",
+      "published": "2026-12-08T08:41:07+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/economy/news/1188132"
+        }
+      ],
+      "id": "e6d134b36d64",
+      "rank": 55
+    },
+    {
+      "title": "তথ্য কমিশনে ১০ অভিযোগের শুনানি, ৯টি নিষ্পত্তি",
+      "url": "https://www.jagonews24.com/national/news/1188131",
+      "published": "2026-12-08T08:39:26+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188131"
+        }
+      ],
+      "id": "0a2cc3e37ebe",
+      "rank": 56
+    },
+    {
+      "title": "আইপিডিসি ফাইন্যান্সে নিয়োগ, থাকতে হবে স্নাতক পাস",
+      "url": "https://www.jagonews24.com/jago-jobs/news/1188130",
+      "published": "2026-12-08T08:37:26+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1188130"
+        }
+      ],
+      "id": "381f1c5ba279",
+      "rank": 57
+    },
+    {
+      "title": "পাকিস্তানে সন্ত্রাসী হামলার নিন্দা জানালো বাংলাদেশ",
+      "url": "https://www.jagonews24.com/national/news/1188128",
+      "published": "2026-12-08T08:36:02+00:00",
       "image": "",
       "category": "আন্তর্জাতিক",
       "sources": [
         {
           "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188085"
+          "url": "https://www.jagonews24.com/national/news/1188128"
         }
       ],
-      "id": "65cc66086413",
-      "rank": 5
+      "id": "5d73f01d82df",
+      "rank": 58
+    },
+    {
+      "title": "যৌতুকের ১০ লাখ টাকা না পেয়ে স্ত্রীকে পুড়িয়ে হত্যা, তিনদিন পর দাফন",
+      "url": "https://www.jagonews24.com/country/news/1188127",
+      "published": "2026-12-08T08:32:42+00:00",
+      "image": "",
+      "category": "অপরাধ",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188127"
+        }
+      ],
+      "id": "df776ac5ce5d",
+      "rank": 59
+    },
+    {
+      "title": "দুই মাসে মোটরসাইকেল দুর্ঘটনায় ২৯৯ জনের মৃত্যু",
+      "url": "https://www.jagonews24.com/national/news/1188126",
+      "published": "2026-12-08T08:31:08+00:00",
+      "image": "",
+      "category": "অপরাধ",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188126"
+        }
+      ],
+      "id": "7ae6c710de9c",
+      "rank": 60
+    },
+    {
+      "title": "পর্যটকের চাহিদা ও পর্যটনশিল্পের নতুন সম্ভাবনা নিয়ে বিশেষ আলোচনা । পর্ব-০২ । ট্যুরিজম মেলা",
+      "url": "https://www.prothomalo.com/video/7vqwo4qx9w",
+      "published": "2026-12-08T08:31:00+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/ojbv9nsm/vlcsnap-2026-12-08-14h23m48s673.png",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/video/7vqwo4qx9w"
+        }
+      ],
+      "id": "58b5dc579404",
+      "rank": 61
+    },
+    {
+      "title": "এবার ‘খলনায়ক’, কোন পথে হাঁটছেন নিশো",
+      "url": "https://www.prothomalo.com/entertainment/tv/z4lddnqp0u",
+      "published": "2026-12-08T08:30:41+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/mi4swo6a/5L3A5352.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/entertainment/tv/z4lddnqp0u"
+        }
+      ],
+      "id": "336eebe5a1e6",
+      "rank": 62
+    },
+    {
+      "title": "বিদেশে যাওয়া মানেই মেধা পাচার নয়: ববি হাজ্জাজ",
+      "url": "https://www.jagonews24.com/education/news/1188125",
+      "published": "2026-12-08T08:29:46+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/education/news/1188125"
+        }
+      ],
+      "id": "963197f0d887",
+      "rank": 63
+    },
+    {
+      "title": "কে ভোট দিলেন, তা শনাক্তে প্ল্যাটফর্ম তৈরির উদ্যোগ ইসির",
+      "url": "https://www.jagonews24.com/national/news/1188124",
+      "published": "2026-12-08T08:29:43+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188124"
+        }
+      ],
+      "id": "fdac9cab4264",
+      "rank": 64
+    },
+    {
+      "title": "বাংলাদেশ-জর্ডানের মধ্যে বাণিজ্য ও বিনিয়োগ বাড়ানোর আহ্বান রাষ্ট্রপতির",
+      "url": "https://www.jagonews24.com/national/news/1188123",
+      "published": "2026-12-08T08:29:37+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/national/news/1188123"
+        }
+      ],
+      "id": "f8664d96fc48",
+      "rank": 65
+    },
+    {
+      "title": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ জনের মৃত্যু, মোটরসাইকেলে প্রাণহানি বেশি",
+      "url": "https://www.prothomalo.com/bangladesh/irpedpx8yi",
+      "published": "2026-12-08T08:28:09+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-05-25/nladp9fy/prothomalo_bangla2023_11bd4fc6c6_7409_4c71_92f8_1a7f024062a7roadaccident01.avif",
+      "category": "অপরাধ",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/irpedpx8yi"
+        }
+      ],
+      "id": "dc51cfdcf3ca",
+      "rank": 66
+    },
+    {
+      "title": "জাতীয় চিড়িয়াখানা: সিংহ-বাঘের জন্য কতটা মাংস লাগে",
+      "url": "https://www.prothomalo.com/bangladesh/capital/jaatiiyy-cirriyyaakhaanaa-sinh-baagher-jny-ktttaa-maans-laage",
+      "published": "2026-12-08T08:27:49+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/bnof4vgm/WhatsApp_Image_2026_12_08_at_11_38_13_AM.jpeg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/capital/jaatiiyy-cirriyyaakhaanaa-sinh-baagher-jny-ktttaa-maans-laage"
+        }
+      ],
+      "id": "037232741578",
+      "rank": 67
+    },
+    {
+      "title": "পরিচয় মিলেছে ফরিদপুরে নিহত মা-মেয়েসহ ৫ জনের",
+      "url": "https://www.jagonews24.com/country/news/1188121",
+      "published": "2026-12-08T08:26:55+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188121"
+        }
+      ],
+      "id": "45ee8732d08a",
+      "rank": 68
+    },
+    {
+      "title": "শেখ হাসিনার বিষয়ে আইন নিজস্ব গতিতে চলবে: অ্যাটর্নি জেনারেল",
+      "url": "https://www.jagonews24.com/law-courts/news/1188120",
+      "published": "2026-12-08T08:25:29+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/law-courts/news/1188120"
+        }
+      ],
+      "id": "836e26d3063a",
+      "rank": 69
+    },
+    {
+      "title": "গ্যাসের সমস্যা বা লিকেজ? যোগাযোগ করবেন যেসব নম্বরে",
+      "url": "https://www.jagonews24.com/feature/news/1188119",
+      "published": "2026-12-08T08:25:00+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/feature/news/1188119"
+        }
+      ],
+      "id": "364e751cc680",
+      "rank": 70
+    },
+    {
+      "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশের সংঘর্ষ, আটক ৬",
+      "url": "https://www.prothomalo.com/video/bangladesh/nmwms9sp2s",
+      "published": "2026-12-08T08:23:12+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/nuqcda3g/WEB-UPPPPPPPPPPPPP.jpg",
+      "category": "অপরাধ",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/video/bangladesh/nmwms9sp2s"
+        }
+      ],
+      "id": "e03296367d65",
+      "rank": 71
+    },
+    {
+      "title": "মুক্তিযুদ্ধের গণকবরে বসে জুয়ারী-মাদকসেবীদের আসর, পরিণত হয়েছে জঙ্গলে",
+      "url": "https://www.jagonews24.com/country/news/1188118",
+      "published": "2026-12-08T08:21:35+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/country/news/1188118"
+        }
+      ],
+      "id": "f01554241276",
+      "rank": 72
+    },
+    {
+      "title": "রোমান স্পেস টেলিস্কোপে তোলা মহাকাশের বিস্ময়কর দৃশ্য প্রথমবারের মতো প্রকাশ্যে",
+      "url": "https://www.prothomalo.com/world/mxj088s34k",
+      "published": "2026-12-08T08:21:25+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/j4irvfhi/the-Orion-Nebula.webp",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/mxj088s34k"
+        }
+      ],
+      "id": "70ab24b33041",
+      "rank": 73
+    },
+    {
+      "title": "নিষেধাজ্ঞায়ও কাজ হচ্ছে না, সমাধান কিসে",
+      "url": "https://www.prothomalo.com/sports/football/cov6iwgma4",
+      "published": "2026-12-08T08:18:42+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/hdl1ydy8/WhatsApp-Image-2026-12-04-at-10.48.51-PM.jpeg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/football/cov6iwgma4"
+        }
+      ],
+      "id": "a22640c8b1e8",
+      "rank": 74
+    },
+    {
+      "title": "৩৪ বাংলাদেশিসহ ১৮৭ অভিবাসীকে ফেরত পাঠালো মালয়েশিয়া",
+      "url": "https://www.jagonews24.com/probash/news/1188117",
+      "published": "2026-12-08T08:18:17+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/probash/news/1188117"
+        }
+      ],
+      "id": "68f1944aa147",
+      "rank": 75
+    },
+    {
+      "title": "টানা তৃতীয়বার কলকাতা আন্তর্জাতিক বইমেলায় থাকছে না বাংলাদেশ",
+      "url": "https://www.jagonews24.com/international/news/1188115",
+      "published": "2026-12-08T08:16:47+00:00",
+      "image": "",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "জাগো নিউজ ২৪",
+          "url": "https://www.jagonews24.com/international/news/1188115"
+        }
+      ],
+      "id": "13946727add3",
+      "rank": 76
+    },
+    {
+      "title": "শেখ হাসিনা আসছেন না, এটা ফর শিওর: জাহেদ উর রহমান",
+      "url": "https://www.prothomalo.com/video/bangladesh/5hytb05clg",
+      "published": "2026-12-08T08:13:09+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/0ya0kyz6/zahed.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/video/bangladesh/5hytb05clg"
+        }
+      ],
+      "id": "667c225bac58",
+      "rank": 77
+    },
+    {
+      "title": "হৃৎপিণ্ডের শব্দ শুনে রোগের সংকেত ধরবে তিন তরুণের যন্ত্র",
+      "url": "https://www.prothomalo.com/lifestyle/u6ebriqbp3",
+      "published": "2026-12-08T08:00:57+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-06/2q6i9skt/a6d3d00f-6c40-4a8e-a37f-f8ca506a45d7.jfif",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/lifestyle/u6ebriqbp3"
+        }
+      ],
+      "id": "422a0a779b3b",
+      "rank": 78
+    },
+    {
+      "title": "মেকআপ ও চুলের সাজের পেছনে কত অর্থ ব্যয় করেন জাপানের প্রধানমন্ত্রী",
+      "url": "https://www.prothomalo.com/world/asia/sbv7je089f",
+      "published": "2026-12-08T08:00:00+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2025-10-04/do56dtvl/Sanae-Takaichi.jpg",
+      "category": "রাজনীতি",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/asia/sbv7je089f"
+        }
+      ],
+      "id": "e09702eb7bac",
+      "rank": 79
+    },
+    {
+      "title": "প্রমাণ করতে চাই, রাজনৈতিক সরকারের অধীনেও সুন্দর নির্বাচন সম্ভব: সিইসি",
+      "url": "https://www.prothomalo.com/politics/bnhx8e22fi",
+      "published": "2026-12-08T07:56:38+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/40obai1x/CEC.jfif",
+      "category": "রাজনীতি",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/politics/bnhx8e22fi"
+        }
+      ],
+      "id": "f06e9650531c",
+      "rank": 80
+    },
+    {
+      "title": "প্রতিরক্ষা উপদেষ্টার সঙ্গে চীনের চার্জ দ্য অ্যাফেয়ার্সের সাক্ষাৎ, সহযোগিতা সুদৃঢ় করার অঙ্গীকার",
+      "url": "https://www.prothomalo.com/bangladesh/pidhyjktml",
+      "published": "2026-12-08T07:48:20+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/l995v2by/China.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/pidhyjktml"
+        }
+      ],
+      "id": "368400c385cf",
+      "rank": 81
+    },
+    {
+      "title": "সহজ আয়ের হাতছানি, সরকারি সিকিউরিটিজে বিনিয়োগ করতে চায় কৃষি ব্যাংক",
+      "url": "https://www.prothomalo.com/business/bank/xjka2xwxf4",
+      "published": "2026-12-08T07:45:15+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/aejxwj8a/Untitled-7.jpg",
+      "category": "রাজনীতি",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/bank/xjka2xwxf4"
+        }
+      ],
+      "id": "bd9cb406c16e",
+      "rank": 82
+    },
+    {
+      "title": "আশা করব এ রকম আর ঘটবে না, ঘটলে অনেক কিছু হতে পারে: জাহেদ উর রহমান",
+      "url": "https://www.prothomalo.com/bangladesh/r1wbmex440",
+      "published": "2026-12-08T07:42:04+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/oh191sy6/information-adviser.jpeg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/r1wbmex440"
+        }
+      ],
+      "id": "f1e7f33a80e2",
+      "rank": 83
+    },
+    {
+      "title": "৯ মাস মাঠের বাইরে থেকে তানজিম বুঝেছেন, খেলাই জীবন",
+      "url": "https://www.prothomalo.com/sports/cricket/rmlsi0gaft",
+      "published": "2026-12-08T07:34:48+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2023-08/09c7f99d-6341-436b-9470-9ec471e546c6/Tanjim_Sakib___1.jpg",
+      "category": "খেলা",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/rmlsi0gaft"
+        }
+      ],
+      "id": "b61936de6d68",
+      "rank": 84
+    },
+    {
+      "title": "আজকের বিনিময় হার",
+      "url": "https://www.prothomalo.com/business/bank/oobojt7yck",
+      "published": "2026-12-08T07:31:22+00:00",
+      "image": "",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/bank/oobojt7yck"
+        }
+      ],
+      "id": "8bfb5c15433b",
+      "rank": 85
+    },
+    {
+      "title": "হাসপাতালে সালমান খানের মা সালমা খান, কেমন আছেন তিনি",
+      "url": "https://www.prothomalo.com/entertainment/bollywood/ocuwbncb5m",
+      "published": "2026-12-08T07:30:24+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/ptsjhjue/ANI-20230515033210.jpg",
+      "category": "স্বাস্থ্য",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/entertainment/bollywood/ocuwbncb5m"
+        }
+      ],
+      "id": "2f439ba421d0",
+      "rank": 86
+    },
+    {
+      "title": "করোনার নতুন ধরন ‘পেরিজোভ’ কী, ছড়িয়েছে কোন দেশে",
+      "url": "https://www.prothomalo.com/world/usa/w8qfs42t0j",
+      "published": "2026-12-08T07:29:53+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/gm6ooyq7/COVID-variant.jpeg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/usa/w8qfs42t0j"
+        }
+      ],
+      "id": "b737f42718d5",
+      "rank": 87
+    },
+    {
+      "title": "অভিজ্ঞতা থাকলে ব্যাংক এশিয়ায় চাকরির বড় সুযোগ, পদ ইও পর্যন্ত",
+      "url": "https://www.prothomalo.com/chakri/employment/tgv09c9t1y",
+      "published": "2026-12-08T07:28:22+00:00",
+      "image": "https://media.prothomalo.com/prothomalo/import/media/2020/01/17/babe4809ba2f8df80a4b76d9a4ff6fa2-5e216c1233c57.jpg",
+      "category": "অর্থনীতি",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/chakri/employment/tgv09c9t1y"
+        }
+      ],
+      "id": "a0e960102140",
+      "rank": 88
+    },
+    {
+      "title": "‘ডাকাত পড়েছে’ মাইকিং, এরপর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে পুলিশের পাল্টাপাল্টি ধাওয়া",
+      "url": "https://www.prothomalo.com/bangladesh/district/llbk9h3gzs",
+      "published": "2026-12-08T07:27:11+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/t2qkac70/jamalpurdh056320261208jamalpur-pic-1.jpg",
+      "category": "অপরাধ",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/llbk9h3gzs"
+        }
+      ],
+      "id": "0c0eb66b941f",
+      "rank": 89
+    },
+    {
+      "title": "ঋণের হিসাবের বাইরে শিক্ষার স্বপ্ন",
+      "url": "https://nagorik.prothomalo.com/reader/yqvssob9fw",
+      "published": "2026-12-08T07:21:09+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-10/7ty7bus0/DULIBAREY05051520.jpg",
+      "category": "শিক্ষা",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://nagorik.prothomalo.com/reader/yqvssob9fw"
+        }
+      ],
+      "id": "8107d87cbb62",
+      "rank": 90
+    },
+    {
+      "title": "আরবের ‘বুদ্ধিমান’ পাগলেরা: কেউ বিদ্রোহী, কেউ দরবেশ, কেউ প্রেমিক",
+      "url": "https://www.prothomalo.com/religion/islam/tq7bghhbua",
+      "published": "2026-12-08T07:06:56+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/y8mlkn91/GeminiGeneratedImagey2h5zxy2h5zxy2h5.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/religion/islam/tq7bghhbua"
+        }
+      ],
+      "id": "107d2a6f146d",
+      "rank": 91
+    },
+    {
+      "title": "দেশের ব্যাংক খাত ‘খুব দুর্বল’, খেলাপি ঋণের বোঝা কাটাতে সময় লাগবে, মুডিসের প্রতিবেদন",
+      "url": "https://www.prothomalo.com/business/economics/to13vmkrrt",
+      "published": "2026-12-08T07:01:44+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2023-05/08b94f61-e977-4437-922c-66d683f41583/moody.jfif",
+      "category": "অর্থনীতি",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/to13vmkrrt"
+        }
+      ],
+      "id": "ee1399040fad",
+      "rank": 92
+    },
+    {
+      "title": "‘বাবা কবে আসবে’—মেয়ে রাজস্বীর প্রশ্নের উত্তর নেই মায়ের কাছে",
+      "url": "https://www.prothomalo.com/bangladesh/district/8fo8033nnz",
+      "published": "2026-12-08T06:58:13+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/t0fcz457/Mymen-1.jpg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/8fo8033nnz"
+        }
+      ],
+      "id": "048c8c3917f7",
+      "rank": 93
+    },
+    {
+      "title": "নেতানিয়াহুর কারণে যুক্তরাষ্ট্রের সঙ্গে ইসরায়েলের ক্ষতিগ্রস্ত সম্পর্ক কি স্বাভাবিক করতে পারবেন আইজেনকট",
+      "url": "https://www.prothomalo.com/world/middle-east/yjc9k1w2db",
+      "published": "2026-12-08T06:54:54+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/4l81oiku/chief-Gadi-Eisenkot.jpg",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/middle-east/yjc9k1w2db"
+        }
+      ],
+      "id": "0999c0aa22e5",
+      "rank": 94
+    },
+    {
+      "title": "নোয়াখালীতে হঠাৎ ভেঙে পড়ল মঞ্চ, কেমন আছেন অ্যাশেজের সদস্যরা",
+      "url": "https://www.prothomalo.com/entertainment/song/0s8oov24r7",
+      "published": "2026-12-08T06:49:13+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/r3cryfu5/WhatsApp-Image-2026-12-08-at-12.26.36-PM.jpeg",
+      "category": "জাতীয়",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/entertainment/song/0s8oov24r7"
+        }
+      ],
+      "id": "18466ce761f3",
+      "rank": 95
+    },
+    {
+      "title": "গঙ্গা চুক্তির মেয়াদ শেষ হতে আর চার দিন, আলোচনায় আগ্রহ দেখাচ্ছে না ভারত",
+      "url": "https://www.prothomalo.com/bangladesh/mwgkzlpcbz",
+      "published": "2026-12-08T06:48:21+00:00",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/vhid98om/2.avif",
+      "category": "আন্তর্জাতিক",
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/mwgkzlpcbz"
+        }
+      ],
+      "id": "4bca57d90d59",
+      "rank": 96
     },
     {
       "title": "সপ্তাহে ৬ দিন মাংস, ১ দিন উপোস চিড়িয়াখানার বাঘ-সিংহদের",
@@ -93,7 +1458,7 @@
         }
       ],
       "id": "b7d57451d8c6",
-      "rank": 6
+      "rank": 97
     },
     {
       "title": "রংপুরের সিদল, ঘর থেকে অনলাইনে",
@@ -108,70 +1473,10 @@
         }
       ],
       "id": "112297852b8b",
-      "rank": 7
+      "rank": 98
     },
     {
-      "title": "সজীব গ্রুপে নিয়োগ, ৪৫ বছর বয়সেও আবেদন",
-      "url": "https://www.jagonews24.com/jago-jobs/news/1188084",
-      "published": "2026-12-08T06:40:50+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/jago-jobs/news/1188084"
-        }
-      ],
-      "id": "d467bb8b09ef",
-      "rank": 8
-    },
-    {
-      "title": "রাজনৈতিক অস্থিরতায় ভুগছে শোবিজ, কবে আসছে সোলসের অ্যালবাম?",
-      "url": "https://www.jagonews24.com/entertainment/news/1188083",
-      "published": "2026-12-08T06:39:53+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/entertainment/news/1188083"
-        }
-      ],
-      "id": "7c92fa344f0f",
-      "rank": 9
-    },
-    {
-      "title": "একাধিক মামলার আসামি আওয়ামী লীগ নেতা গ্রেফতার",
-      "url": "https://www.jagonews24.com/national/news/1188081",
-      "published": "2026-12-08T06:38:34+00:00",
-      "image": "",
-      "category": "অপরাধ",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188081"
-        }
-      ],
-      "id": "3800ead4b29a",
-      "rank": 10
-    },
-    {
-      "title": "কুবি’র দত্ত হলে মারামারির ঘটনায় চার সদস্যের তদন্ত কমিটি",
-      "url": "https://www.jagonews24.com/campus/news/1188078",
-      "published": "2026-12-08T06:34:19+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/campus/news/1188078"
-        }
-      ],
-      "id": "ca64baa03aa5",
-      "rank": 11
-    },
-    {
-      "title": "কোটিপতি বৈভব সূর্যবংশীকে কেন হাতখরচ না দিয়ে বকা দেন তাঁর বাবা",
+      "title": "১৫ বছর বয়সেই কোটিপতি, তবু সূর্যবংশীকে হাতখরচ দেন না বাবা",
       "url": "https://www.prothomalo.com/sports/cricket/aydppqvsww",
       "published": "2026-12-08T06:33:55+00:00",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-25/nc3v9k9f/419620.webp",
@@ -182,578 +1487,8 @@
           "url": "https://www.prothomalo.com/sports/cricket/aydppqvsww"
         }
       ],
-      "id": "7d525edd280d",
-      "rank": 12
-    },
-    {
-      "title": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তরে চাকরি, বেতন স্কেল ২৩৫০০-৫৬৮০০ টাকা, আবেদন ফি ১১২ টাকা",
-      "url": "https://www.prothomalo.com/chakri/employment/neeix6x4c9",
-      "published": "2026-12-08T06:33:29+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2020-12/614f1f56-0436-44d5-bd9e-5fdd0cbcf173/451c7e8d-3819-4f50-80df-9f0604330e9b.jpg",
-      "category": "স্বাস্থ্য",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/chakri/employment/neeix6x4c9"
-        }
-      ],
-      "id": "6d276e4117fb",
-      "rank": 13
-    },
-    {
-      "title": "সহজ জীবন",
-      "url": "https://nagorik.prothomalo.com/durporobash/3nknkbiguf",
-      "published": "2026-12-08T06:30:50+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-10-23/vdna08yr/Capture.PNG",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://nagorik.prothomalo.com/durporobash/3nknkbiguf"
-        }
-      ],
-      "id": "ca473ce036d2",
-      "rank": 14
-    },
-    {
-      "title": "কিচ্ছু ভাল্লাগে না!",
-      "url": "https://www.prothomalo.com/fun/eikowvmz16",
-      "published": "2026-12-08T06:30:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/pio9g606/paro-web.jpg.jpeg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/fun/eikowvmz16"
-        }
-      ],
-      "id": "9c1bebf4d2e9",
-      "rank": 15
-    },
-    {
-      "title": "আলোচিত ৭ খুন মামলার আপিল শুনানি চলছে",
-      "url": "https://www.jagonews24.com/law-courts/news/1188077",
-      "published": "2026-12-08T06:29:41+00:00",
-      "image": "",
-      "category": "অপরাধ",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/law-courts/news/1188077"
-        }
-      ],
-      "id": "07e4fbae92d5",
-      "rank": 16
-    },
-    {
-      "title": "শেখ হাসিনা আসছেন না, টিকিট না পাওয়ার অজুহাত দেখাচ্ছেন: তথ্য উপদেষ্টা",
-      "url": "https://www.jagonews24.com/national/news/1188076",
-      "published": "2026-12-08T06:27:16+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188076"
-        }
-      ],
-      "id": "01af1f5bd0f3",
-      "rank": 17
-    },
-    {
-      "title": "শেরেবাংলা নগরে সচিবালয় প্রকল্পের ব্যয় বাড়ল ১,৫২৬ কোটি টাকা",
-      "url": "https://www.prothomalo.com/bangladesh/9xisyun89n",
-      "published": "2026-12-08T06:24:41+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/o2stqkjb/WhatsApp-Image-2026-12-08-at-11.47.10-AM.jpeg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/9xisyun89n"
-        }
-      ],
-      "id": "1fc252d3e56f",
-      "rank": 18
-    },
-    {
-      "title": "প্রভাবমুক্ত নির্বাচন আয়োজনে সর্বোচ্চ চেষ্টা করবে বিএনপি",
-      "url": "https://www.jagonews24.com/politics/news/1188075",
-      "published": "2026-12-08T06:22:21+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/politics/news/1188075"
-        }
-      ],
-      "id": "eca92ca1b9d5",
-      "rank": 19
-    },
-    {
-      "title": "কার্যক্রম নিষিদ্ধ দলের নেতারা যেন ইউপি নির্বাচনে প্রার্থী হতে না পারেন",
-      "url": "https://www.jagonews24.com/politics/news/1188074",
-      "published": "2026-12-08T06:20:53+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/politics/news/1188074"
-        }
-      ],
-      "id": "88f72c56b95b",
-      "rank": 20
-    },
-    {
-      "title": "১৭ দেশের কমিটি বিলুপ্ত করলো এনসিপি",
-      "url": "https://www.jagonews24.com/politics/news/1188073",
-      "published": "2026-12-08T06:15:24+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/politics/news/1188073"
-        }
-      ],
-      "id": "8503112c448e",
-      "rank": 21
-    },
-    {
-      "title": "আদালত চত্বরে চড় খেলেন ফরাসি ধনকুবের ভিনসেন্ট বলোরে",
-      "url": "https://www.prothomalo.com/video/international/qufl7t0g5z",
-      "published": "2026-12-08T06:15:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/ryhtbpp4/WEB.jpg",
-      "category": "অপরাধ",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/video/international/qufl7t0g5z"
-        }
-      ],
-      "id": "e1b2d448b061",
-      "rank": 22
-    },
-    {
-      "title": "শীতকালে পা ফাটার প্রতিকার কী",
-      "url": "https://www.prothomalo.com/lifestyle/health/2vqtt9r14x",
-      "published": "2026-12-08T06:12:22+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2025-11-18/5j3gaw3s/IMG4917.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/lifestyle/health/2vqtt9r14x"
-        }
-      ],
-      "id": "69bae150cdb5",
-      "rank": 23
-    },
-    {
-      "title": "সব বিচারপতিকে নিয়ে সুপ্রিম কোর্টের ফুলকোর্ট সভা বুধবার",
-      "url": "https://www.jagonews24.com/law-courts/news/1188072",
-      "published": "2026-12-08T06:10:22+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/law-courts/news/1188072"
-        }
-      ],
-      "id": "d325c6780cf7",
-      "rank": 24
-    },
-    {
-      "title": "একনেক সভায় ১৩ প্রকল্প, স্বাস্থ্য ও সামাজিক অবকাঠামো খাতে গুরুত্ব বেশি",
-      "url": "https://www.jagonews24.com/economy/news/1188071",
-      "published": "2026-12-08T06:09:58+00:00",
-      "image": "",
-      "category": "স্বাস্থ্য",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/economy/news/1188071"
-        }
-      ],
-      "id": "f937777970a4",
-      "rank": 25
-    },
-    {
-      "title": "ধনীরা সন্তানদের হাতে সম্পদ তুলে দেন না কেন?",
-      "url": "https://www.jagonews24.com/probash/news/1188070",
-      "published": "2026-12-08T06:06:35+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/probash/news/1188070"
-        }
-      ],
-      "id": "36468b7a3382",
-      "rank": 26
-    },
-    {
-      "title": "মোটরসাইকেলের গতি কমতেই ছুরিকাঘাত করেন যুবক, ঘটনাস্থলেই চালক নিহত",
-      "url": "https://www.prothomalo.com/bangladesh/district/2qxlbxrq1m",
-      "published": "2026-12-08T06:05:38+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/z5p0m0rq/Capture-%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0.JPG",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/2qxlbxrq1m"
-        }
-      ],
-      "id": "2160233e00f2",
-      "rank": 27
-    },
-    {
-      "title": "বেলুচিস্তানে খনিতে হামলার পেছন ‘র’, অভিযোগ পাকিস্তানের",
-      "url": "https://www.prothomalo.com/world/pakistan/j3li6xes6p",
-      "published": "2026-12-08T06:01:44+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/91ftjfz9/Interior-Minister-Mohsin-Naqvi.webp",
-      "category": "আন্তর্জাতিক",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/pakistan/j3li6xes6p"
-        }
-      ],
-      "id": "6681497b662e",
-      "rank": 28
-    },
-    {
-      "title": "বগুড়ায় শৃঙ্খলা ভঙ্গের অভিযোগে স্বেচ্ছাসেবক দলের নেতা বহিষ্কার",
-      "url": "https://www.jagonews24.com/country/news/1188069",
-      "published": "2026-12-08T06:00:46+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188069"
-        }
-      ],
-      "id": "23a0f94e9d04",
-      "rank": 29
-    },
-    {
-      "title": "শীতের চেনা রূপে ফিরছে প্রকৃতি, ফিরছে কুয়াশায় ঢাকা গ্রামের সকাল",
-      "url": "https://www.prothomalo.com/video/bangladesh/myc6g5613k",
-      "published": "2026-12-08T06:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/ltvazfdd/winter.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/video/bangladesh/myc6g5613k"
-        }
-      ],
-      "id": "f4042d84303f",
-      "rank": 30
-    },
-    {
-      "title": "আফগানিস্তানে পাকিস্তানের বিমান হামলায় নিহত ৩, বাড়ছে উত্তেজনা",
-      "url": "https://www.jagonews24.com/international/news/1188068",
-      "published": "2026-12-08T06:00:00+00:00",
-      "image": "",
-      "category": "আন্তর্জাতিক",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/international/news/1188068"
-        }
-      ],
-      "id": "6d179366a832",
-      "rank": 31
-    },
-    {
-      "title": "চট্টগ্রামে শিক্ষার্থীকে যৌন নিপীড়নের অভিযোগ, মাদরাসায় হামলা-ভাঙচুর",
-      "url": "https://www.jagonews24.com/national/news/1188067",
-      "published": "2026-12-08T05:59:53+00:00",
-      "image": "",
-      "category": "শিক্ষা",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188067"
-        }
-      ],
-      "id": "5ff878c555fd",
-      "rank": 32
-    },
-    {
-      "title": "মুক্তিযুদ্ধ আর্কাইভ কেন দরকার",
-      "url": "https://www.prothomalo.com/opinion/column/i5bls28yak",
-      "published": "2026-12-08T05:57:08+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/0lm744ap/Pic-2.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/opinion/column/i5bls28yak"
-        }
-      ],
-      "id": "553b06ddd38f",
-      "rank": 33
-    },
-    {
-      "title": "খামেনি নেই, পরমাণু অস্ত্র নিষিদ্ধের ফতোয়াও আর নেই: আরাগচি",
-      "url": "https://www.jagonews24.com/international/news/1188066",
-      "published": "2026-12-08T05:56:38+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/international/news/1188066"
-        }
-      ],
-      "id": "52a16583aabf",
-      "rank": 34
-    },
-    {
-      "title": "ইউপি ভোট সুষ্ঠু না হলে সরকার-ইসির ভাবমূর্তি নষ্ট হবে: সিইসি",
-      "url": "https://www.jagonews24.com/national/news/1188064",
-      "published": "2026-12-08T05:54:10+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188064"
-        }
-      ],
-      "id": "b280cc58eeef",
-      "rank": 35
-    },
-    {
-      "title": "কেরানীগঞ্জে ৭৬ ককটেল উদ্ধার মামলায় রিমান্ডে নিষিদ্ধ ছাত্রলীগের ৩ নেতা",
-      "url": "https://www.jagonews24.com/law-courts/news/1188063",
-      "published": "2026-12-08T05:53:08+00:00",
-      "image": "",
-      "category": "অপরাধ",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/law-courts/news/1188063"
-        }
-      ],
-      "id": "9b2bf5ae7a24",
-      "rank": 36
-    },
-    {
-      "title": "যাঁর ঘর থেকে শিশুর লাশ উদ্ধার, অন্যদের সঙ্গে তিনিও খোঁজাখুঁজি করছিলেন",
-      "url": "https://www.prothomalo.com/bangladesh/district/vvp9vm4l7h",
-      "published": "2026-12-08T05:52:12+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-02/7b3kk4q2/ChildDeath.avif",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/vvp9vm4l7h"
-        }
-      ],
-      "id": "be900fd46173",
-      "rank": 37
-    },
-    {
-      "title": "ছয় বছর পর নতুন নাটকে অপূর্ব-শার্লিন",
-      "url": "https://www.jagonews24.com/entertainment/news/1188062",
-      "published": "2026-12-08T05:51:20+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/entertainment/news/1188062"
-        }
-      ],
-      "id": "181719a44881",
-      "rank": 38
-    },
-    {
-      "title": "বিশ্বের দ্বিতীয় শক্তিশালী পাসপোর্ট এখন মালয়েশিয়ার",
-      "url": "https://www.jagonews24.com/probash/news/1188061",
-      "published": "2026-12-08T05:47:21+00:00",
-      "image": "",
-      "category": "আন্তর্জাতিক",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/probash/news/1188061"
-        }
-      ],
-      "id": "3c47c296b413",
-      "rank": 39
-    },
-    {
-      "title": "‘নিজেকে চিমটি কেটে দেখেছি’, শাবনূরের সঙ্গে নেচে জায়েদ খান",
-      "url": "https://www.prothomalo.com/video/entertainment/rk470tizsk",
-      "published": "2026-12-08T05:46:04+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/mccm9sqx/ZAYED-KHAN.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/video/entertainment/rk470tizsk"
-        }
-      ],
-      "id": "becd7afd6cb0",
-      "rank": 40
-    },
-    {
-      "title": "যেসব এলাকায় উড়েছিল আজ স্বাধীন দেশের পতাকা",
-      "url": "https://www.jagonews24.com/country/news/1188060",
-      "published": "2026-12-08T05:43:31+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188060"
-        }
-      ],
-      "id": "94d559dc2862",
-      "rank": 41
-    },
-    {
-      "title": "এসআরবি–৩ সদর দপ্তরে ককটেল বিস্ফোরণ, আরেকটি ছুড়ে পালানোর সময় তরুণ আটক",
-      "url": "https://www.prothomalo.com/bangladesh/crime/cnaq5myjqq",
-      "published": "2026-12-08T05:42:22+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/l6lcylul/1c16f9ff-2a15-4af0-ac6f-2832c27fa759.jfif",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/crime/cnaq5myjqq"
-        }
-      ],
-      "id": "1a3654141ca1",
-      "rank": 42
-    },
-    {
-      "title": "মানসিক শূন্যতা কাটাতে সন্তানকে খেলাধুলা ও সাংস্কৃতিক চর্চায় যুক্ত করুন",
-      "url": "https://trust.prothomalo.com/activities/drug-abuse/1j8s6cjizz",
-      "published": "2026-12-08T05:40:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/4xw2loen/Dr.-Farzana-rahman1-1.jpeg",
-      "category": "খেলা",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://trust.prothomalo.com/activities/drug-abuse/1j8s6cjizz"
-        }
-      ],
-      "id": "d8f797e045cf",
-      "rank": 43
-    },
-    {
-      "title": "নারীর প্রতি আকর্ষণ জন্মালে পুরুষরা যা করেন",
-      "url": "https://www.jagonews24.com/lifestyle/news/1188058",
-      "published": "2026-12-08T05:39:56+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/lifestyle/news/1188058"
-        }
-      ],
-      "id": "1e1d346ac40d",
-      "rank": 44
-    },
-    {
-      "title": "এআই বন্ধ নয়, মানুষের অধিকার প্রতিষ্ঠাই হোক বিশ্বব্যবস্থার অঙ্গীকার",
-      "url": "https://www.jagonews24.com/probash/news/1188057",
-      "published": "2026-12-08T05:38:53+00:00",
-      "image": "",
-      "category": "আন্তর্জাতিক",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/probash/news/1188057"
-        }
-      ],
-      "id": "f7df0ce7d7b2",
-      "rank": 45
-    },
-    {
-      "title": "‘বিয়ে-প্রেম জীবনের স্বাভাবিক বিষয় তবে ১৮ বছরের আগে নয়’",
-      "url": "https://www.jagonews24.com/country/news/1188056",
-      "published": "2026-12-08T05:30:55+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188056"
-        }
-      ],
-      "id": "350a109a8464",
-      "rank": 46
-    },
-    {
-      "title": "আর্জেন্টিনায় ফেরা হচ্ছে না মেসির, মায়ামিতে থাকার সিদ্ধান্ত",
-      "url": "https://www.prothomalo.com/sports/football/ah7ezyabc9",
-      "published": "2026-12-08T05:30:47+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/x493wv72/imgi20dm261207LionelMessistrugglingtofindhisdesireagainaftertough2026.jpeg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/football/ah7ezyabc9"
-        }
-      ],
-      "id": "f35d582e7c83",
-      "rank": 47
-    },
-    {
-      "title": "আমি বিজয় দেখেছি",
-      "url": "https://www.bondhushava.com/feature/7e9voi2h2a",
-      "published": "2026-12-08T05:30:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/6ptx55ko/Muktijoddo1971.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.bondhushava.com/feature/7e9voi2h2a"
-        }
-      ],
-      "id": "93047fb78a9b",
-      "rank": 48
-    },
-    {
-      "title": "ইসিতে বিএনপির প্রতিনিধি দল",
-      "url": "https://www.jagonews24.com/national/news/1188054",
-      "published": "2026-12-08T05:29:59+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188054"
-        }
-      ],
-      "id": "aae666dae000",
-      "rank": 49
-    },
-    {
-      "title": "শাপলা চত্বরের মামলায় ট্রাইব্যুনালে ইনু-দীপু মনিসহ ১০ আসামি",
-      "url": "https://www.jagonews24.com/law-courts/news/1188053",
-      "published": "2026-12-08T05:20:46+00:00",
-      "image": "",
-      "category": "অপরাধ",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/law-courts/news/1188053"
-        }
-      ],
-      "id": "3081942682a3",
-      "rank": 50
+      "id": "b9ce0776a63f",
+      "rank": 99
     },
     {
       "title": "আড়াই বছরে শেখ হাসিনা একবারও প্রকাশ্যে এলেন না কেন?",
@@ -768,697 +1503,7 @@
         }
       ],
       "id": "5dcb786efb2e",
-      "rank": 51
-    },
-    {
-      "title": "ডিবিএল গ্রুপে অফিসার নিয়োগ, কর্মস্থল ঢাকা",
-      "url": "https://www.jagonews24.com/jago-jobs/news/1188051",
-      "published": "2026-12-08T05:13:38+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/jago-jobs/news/1188051"
-        }
-      ],
-      "id": "b97e87249cba",
-      "rank": 52
-    },
-    {
-      "title": "হাসপাতালের ১০ টাকার টিকিট ১০০ টাকায় বিক্রি, হাতেনাতে আটক",
-      "url": "https://www.jagonews24.com/country/news/1188050",
-      "published": "2026-12-08T05:13:06+00:00",
-      "image": "",
-      "category": "স্বাস্থ্য",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188050"
-        }
-      ],
-      "id": "05e9e2be1055",
-      "rank": 53
-    },
-    {
-      "title": "পঞ্চগড়ে কমেছে দিনের তাপমাত্রা, বেড়েছে দুর্ভোগ",
-      "url": "https://www.jagonews24.com/country/news/1188049",
-      "published": "2026-12-08T05:12:19+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188049"
-        }
-      ],
-      "id": "abc51068a85f",
-      "rank": 54
-    },
-    {
-      "title": "ড্রোনে ঝুলে যেভাবে দেশে ফিরেছিলেন ইউক্রেনীয় সেনা",
-      "url": "https://www.jagonews24.com/international/news/1188048",
-      "published": "2026-12-08T05:09:50+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/international/news/1188048"
-        }
-      ],
-      "id": "b50ffbff11a5",
-      "rank": 55
-    },
-    {
-      "title": "প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে একনেকের বৈঠক চলছে",
-      "url": "https://www.jagonews24.com/national/news/1188047",
-      "published": "2026-12-08T05:04:28+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188047"
-        }
-      ],
-      "id": "ad669bf4430d",
-      "rank": 56
-    },
-    {
-      "title": "বাগেরহাটে নিখোঁজ সাদ্দামের মরদেহ উদ্ধার",
-      "url": "https://www.jagonews24.com/country/news/1188046",
-      "published": "2026-12-08T05:02:49+00:00",
-      "image": "",
-      "category": "অর্থনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188046"
-        }
-      ],
-      "id": "ae33a9abb38f",
-      "rank": 57
-    },
-    {
-      "title": "ডলফিনদের ওপর ৪০ বছরের গবেষণায় মিলল দীর্ঘায়ুর সম্ভাব্য রহস্য",
-      "url": "https://www.prothomalo.com/technology/science/dbc20ex3xg",
-      "published": "2026-12-08T05:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/6c3yvk38/dolphin.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/technology/science/dbc20ex3xg"
-        }
-      ],
-      "id": "0d0b01f7f773",
-      "rank": 58
-    },
-    {
-      "title": "১৩৩ কোটি টাকায় বিক্রি হলো মাইকেল জ্যাকসনের সেই লাল জ্যাকেট",
-      "url": "https://www.prothomalo.com/entertainment/song/4ebgnwgie0",
-      "published": "2026-12-08T05:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/q54ghfin/thriller-video-4k.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/entertainment/song/4ebgnwgie0"
-        }
-      ],
-      "id": "52e30ad84e32",
-      "rank": 59
-    },
-    {
-      "title": "জোড়া মহিষের দৌড় প্রতিযোগিতা, কী এই কাম্বালা উৎসব?",
-      "url": "https://www.prothomalo.com/video/international/zy84w29va0",
-      "published": "2026-12-08T05:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/lsdx623y/web.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/video/international/zy84w29va0"
-        }
-      ],
-      "id": "38e574d92410",
-      "rank": 60
-    },
-    {
-      "title": "সৌদিতে ওয়ার্কশপে কাজের সময় তেলের ট্যাংক বিস্ফোরণ, ফরিদপুরের আজম নিহত",
-      "url": "https://www.prothomalo.com/bangladesh/district/h1iwpn061c",
-      "published": "2026-12-08T04:55:44+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/0ig05itm/faridpurdh053920261207faridpur-pic-07.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/h1iwpn061c"
-        }
-      ],
-      "id": "3eea1f4b3db6",
-      "rank": 61
-    },
-    {
-      "title": "‘জাকির, মুগ্ধ গুলি খাইছে’, ট্রাইব্যুনালে বন্ধু আশিক",
-      "url": "https://www.jagonews24.com/law-courts/news/1188044",
-      "published": "2026-12-08T04:55:44+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/law-courts/news/1188044"
-        }
-      ],
-      "id": "10c18d5b4f4e",
-      "rank": 62
-    },
-    {
-      "title": "একাত্তরে বিশ্ব কাঁপানো জোয়ান বায়েজের গান এবার বাংলায়, আয়োজনে বাপ্পা",
-      "url": "https://www.jagonews24.com/entertainment/news/1188043",
-      "published": "2026-12-08T04:55:43+00:00",
-      "image": "",
-      "category": "আন্তর্জাতিক",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/entertainment/news/1188043"
-        }
-      ],
-      "id": "5eb7d87fbcaf",
-      "rank": 63
-    },
-    {
-      "title": "১১২ পদে স্বাস্থ্য প্রকৌশল অধিদপ্তরের চাকরির সুযোগ",
-      "url": "https://www.prothomalo.com/chakri/employment/y6cvfstnvp",
-      "published": "2026-12-08T04:55:34+00:00",
-      "image": "https://media.prothomalo.com/prothomalo/import/media/2019/05/05/839ed7f7f6940043c04e0a31c6289473-5cce6c77d5aa6.jpg",
-      "category": "স্বাস্থ্য",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/chakri/employment/y6cvfstnvp"
-        }
-      ],
-      "id": "318de0c8e984",
-      "rank": 64
-    },
-    {
-      "title": "মাছ কমলেও আনন্দে ভাটা পড়েনি বাউত উৎসবে",
-      "url": "https://www.jagonews24.com/country/news/1188042",
-      "published": "2026-12-08T04:55:33+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188042"
-        }
-      ],
-      "id": "475c49fc0e9f",
-      "rank": 65
-    },
-    {
-      "title": "শেখ হাসিনা নাকি কলার ভেলায় চড়ে বাংলাদেশে ফিরবেন: রাশেদ খাঁন",
-      "url": "https://www.jagonews24.com/politics/news/1188040",
-      "published": "2026-12-08T04:54:13+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/politics/news/1188040"
-        }
-      ],
-      "id": "c5ed94917bfd",
-      "rank": 66
-    },
-    {
-      "title": "সিটির বিপক্ষে আধিপত্য ধরে রাখার লড়াইয়ে বার্সেলোনা",
-      "url": "https://www.jagonews24.com/sports/football/1188038",
-      "published": "2026-12-08T04:50:06+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/sports/football/1188038"
-        }
-      ],
-      "id": "1d4e81e4edd9",
-      "rank": 67
-    },
-    {
-      "title": "বেসামরিক আকাশসীমা ব্যবহারে সব রাষ্ট্রের নির্ধারিত নিয়ম মানা উচিত: জাতিসংঘ",
-      "url": "https://www.prothomalo.com/bangladesh/zuj4b44w2r",
-      "published": "2026-12-08T04:46:58+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2023-08/6d3edf2f-1a20-4d7c-bdb6-3d1a2948a566/Farhan_Haq.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/zuj4b44w2r"
-        }
-      ],
-      "id": "7df6a3cfe937",
-      "rank": 68
-    },
-    {
-      "title": "বাজেট প্রণয়নে নাগরিক মতামত জরুরি",
-      "url": "https://www.prothomalo.com/roundtable/d48lh8415p",
-      "published": "2026-12-08T04:45:34+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/jhck2ao9/Untitled-4.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/roundtable/d48lh8415p"
-        }
-      ],
-      "id": "3c5d9b084fab",
-      "rank": 69
-    },
-    {
-      "title": "ইয়ামাল নেই, এবার বার্সেলোনার ‘প্রধান চরিত্র’ হতে চান ৮ কোটি ইউরোর গর্ডন",
-      "url": "https://www.prothomalo.com/sports/football/brvz7efxfm",
-      "published": "2026-12-08T04:45:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/8c4i1hbf/017179-01-02.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/football/brvz7efxfm"
-        }
-      ],
-      "id": "a5ad33151f7d",
-      "rank": 70
-    },
-    {
-      "title": "সচিবালয় স্থানান্তর প্রকল্পের ভিত্তিপ্রস্তর স্থাপন প্রায় দুই মাস পেছালো",
-      "url": "https://www.jagonews24.com/national/news/1188037",
-      "published": "2026-12-08T04:44:20+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188037"
-        }
-      ],
-      "id": "c75bbb4bb48f",
-      "rank": 71
-    },
-    {
-      "title": "ছোট্ট সুন্দর পাখিগুলো",
-      "url": "https://www.prothomalo.com/bangladesh/environment/x1skk8picz",
-      "published": "2026-12-08T04:44:13+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/environment/x1skk8picz"
-        }
-      ],
-      "id": "cea2002014b7",
-      "rank": 72
-    },
-    {
-      "title": "শুভশ্রী, মধুমিতা, দর্শনা, মিমি: নিজের বিয়েতে লাল টুকটুকে বৌয়ের সাজে ৭ টালিউড ডিভা",
-      "url": "https://www.haal.fashion/celeb/look/0ne2wg48ru",
-      "published": "2026-12-08T04:34:55+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/nd1c1m2z/lal455.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.haal.fashion/celeb/look/0ne2wg48ru"
-        }
-      ],
-      "id": "346ebbf339a5",
-      "rank": 73
-    },
-    {
-      "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোনের অনুপ্রবেশ, যা বললো জাতিসংঘ",
-      "url": "https://www.jagonews24.com/international/news/1188035",
-      "published": "2026-12-08T04:34:32+00:00",
-      "image": "",
-      "category": "আন্তর্জাতিক",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/international/news/1188035"
-        }
-      ],
-      "id": "0b1e9e44be69",
-      "rank": 74
-    },
-    {
-      "title": "পৈতৃক সম্পত্তি থেকে বোনকে বঞ্চিত করার ভয়াবহ ৪ পরিণতি",
-      "url": "https://www.prothomalo.com/religion/islam/a2ppktqvor",
-      "published": "2026-12-08T04:32:41+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/hjq1et37/pexels-sumeyyebasbil-27917630.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/religion/islam/a2ppktqvor"
-        }
-      ],
-      "id": "30cccd62ac5e",
-      "rank": 75
-    },
-    {
-      "title": "টঙ্গীতে ছিনতাইকারীর ছুরিকাঘাতে পাঠাও চালক নিহত",
-      "url": "https://www.jagonews24.com/country/news/1188033",
-      "published": "2026-12-08T04:30:46+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188033"
-        }
-      ],
-      "id": "f4724a01ba69",
-      "rank": 76
-    },
-    {
-      "title": "তীব্র শৈত্যপ্রবাহের আভাস, বাড়বে শীতের অনুভূতি",
-      "url": "https://www.jagonews24.com/national/news/1188032",
-      "published": "2026-12-08T04:28:50+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188032"
-        }
-      ],
-      "id": "639a8c264468",
-      "rank": 77
-    },
-    {
-      "title": "আতিফ আসলামের কনসার্টের আয়োজক কাজী রাফসান গ্রেফতার",
-      "url": "https://www.jagonews24.com/entertainment/news/1188031",
-      "published": "2026-12-08T04:22:05+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/entertainment/news/1188031"
-        }
-      ],
-      "id": "d68fe6f6a70c",
-      "rank": 78
-    },
-    {
-      "title": "ট্রাস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, লাগবে স্নাতক পাস",
-      "url": "https://www.jagonews24.com/jago-jobs/news/1188030",
-      "published": "2026-12-08T04:19:34+00:00",
-      "image": "",
-      "category": "অর্থনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/jago-jobs/news/1188030"
-        }
-      ],
-      "id": "7c205644dc71",
-      "rank": 79
-    },
-    {
-      "title": "ফরিদপুরে বাস-কাভার্ডভ্যানের মুখোমুখি সংঘর্ষ, নিহত ৫",
-      "url": "https://www.jagonews24.com/country/news/1188029",
-      "published": "2026-12-08T04:15:34+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/country/news/1188029"
-        }
-      ],
-      "id": "7edc7b28dbd3",
-      "rank": 80
-    },
-    {
-      "title": "বাল্যবিবাহ প্রতিরোধে স্থানীয় উদ্যোগকে কার্যকর করতে হবে",
-      "url": "https://www.prothomalo.com/roundtable/wdt0lpc8kw",
-      "published": "2026-12-08T04:11:28+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/5grqv2mf/Untitled-3.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/roundtable/wdt0lpc8kw"
-        }
-      ],
-      "id": "702140e1c7e4",
-      "rank": 81
-    },
-    {
-      "title": "নিউজিল্যান্ড নারী দলের নতুন কোচ জ্যাকব ওরাম",
-      "url": "https://www.jagonews24.com/sports/cricket/1188027",
-      "published": "2026-12-08T04:08:36+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/sports/cricket/1188027"
-        }
-      ],
-      "id": "f2cdf11e4c48",
-      "rank": 82
-    },
-    {
-      "title": "ঢাকায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪৭ নেতাকর্মী গ্রেফতার",
-      "url": "https://www.jagonews24.com/national/news/1188026",
-      "published": "2026-12-08T04:06:31+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "জাগো নিউজ ২৪",
-          "url": "https://www.jagonews24.com/national/news/1188026"
-        }
-      ],
-      "id": "94ff7c1dab57",
-      "rank": 83
-    },
-    {
-      "title": "বিশ্বকাপ ফাইনালের আগে কী সংকটে পড়েছিল আর্জেন্টিনা দল, মার্তিনেজ পুরোটা না বলে রহস্য রেখে দিলেন",
-      "url": "https://www.prothomalo.com/sports/football/n4wjp2yrop",
-      "published": "2026-12-08T04:01:47+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-07-15/nszpx637/2026-07-03T203931Z1234992024UP1EM731LDUDZRTRMADP3SOCCER-WORLDCUP-ARG-CPV.JPG",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/football/n4wjp2yrop"
-        }
-      ],
-      "id": "afb287920fdf",
-      "rank": 84
-    },
-    {
-      "title": "১ কোটি ৭৭ লাখ অনুসারীকে কাঁদিয়ে ২৩ বছর বয়সেই চলে গেলেন ড্যান থাই",
-      "url": "https://www.prothomalo.com/entertainment/world-cinema/kuc3v8g3wv",
-      "published": "2026-12-08T04:01:35+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/r84llv6k/Dan-Thy-tiktok-120726-7ecd8b22dc194680b2a472586826a414.webp",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/entertainment/world-cinema/kuc3v8g3wv"
-        }
-      ],
-      "id": "02fe61f58093",
-      "rank": 85
-    },
-    {
-      "title": "মিল্কিওয়ের সবচেয়ে নিখুঁত মানচিত্র প্রকাশ করেছে ইউরোপীয় মহাকাশ সংস্থা, নতুন কী আছে",
-      "url": "https://www.kishoralo.com/feature/riuedlx5gk",
-      "published": "2026-12-08T04:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/3afgoqse/1800.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.kishoralo.com/feature/riuedlx5gk"
-        }
-      ],
-      "id": "3bd16a986d40",
-      "rank": 86
-    },
-    {
-      "title": "বিয়ের আসর বসবে ৫ হাজার বছরের পুরোনো স্টোনহেঞ্জে",
-      "url": "https://www.prothomalo.com/world/8rhibkfr45",
-      "published": "2026-12-08T04:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/8gajw97f/Stonehenge-UK.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/8rhibkfr45"
-        }
-      ],
-      "id": "fdcc07f65aee",
-      "rank": 87
-    },
-    {
-      "title": "প্রত্যন্ত গ্রামের স্থাপত্য পেল আড়াই কোটি টাকা পুরস্কার, দেখতে কেমন এটি?",
-      "url": "https://www.prothomalo.com/video/bangladesh/p8eh4k9gbs",
-      "published": "2026-12-08T04:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/k2655cok/WEB.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/video/bangladesh/p8eh4k9gbs"
-        }
-      ],
-      "id": "880483de7a25",
-      "rank": 88
-    },
-    {
-      "title": "ভোলাগঞ্জ সাদাপাথরে ঋতু বদলের ছাপ",
-      "url": "https://www.prothomalo.com/photo/bangladesh/9x3y72kn9e",
-      "published": "2026-12-08T04:00:00+00:00",
-      "image": "",
-      "category": "রাজনীতি",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/photo/bangladesh/9x3y72kn9e"
-        }
-      ],
-      "id": "3c23dbc2a4cd",
-      "rank": 89
-    },
-    {
-      "title": "নবাববাড়ির দুষ্প্রাপ্য অ্যালবামের খোঁজে",
-      "url": "https://www.prothomalo.com/onnoalo/treatise/v0axnwvsbv",
-      "published": "2026-12-08T04:00:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/f20v2ujc/WhatsApp-Image-2026-12-07-at-10.19.33-PM.jpeg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/onnoalo/treatise/v0axnwvsbv"
-        }
-      ],
-      "id": "ded937bafa11",
-      "rank": 90
-    },
-    {
-      "title": "এ সময়ের বিয়ের ছবি, অথচ মনে হবে সেই সত্তর–আশির দশকের",
-      "url": "https://www.prothomalo.com/lifestyle/relation/u22tyuwkp5",
-      "published": "2026-12-08T04:00:00+00:00",
-      "image": "",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/lifestyle/relation/u22tyuwkp5"
-        }
-      ],
-      "id": "faa4a737be06",
-      "rank": 91
-    },
-    {
-      "title": "জাতীয় চিড়িয়াখানায় সিংহ-বাঘের জন্য প্রতিদিন কত কেজি মাংস লাগে",
-      "url": "https://www.prothomalo.com/bangladesh/capital/m7bh1g5tr0",
-      "published": "2026-12-08T03:51:38+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/0ee8nzwa/4fb0aee3-e0f0-48c2-8aac-2481b606b0da.jfif",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/m7bh1g5tr0"
-        }
-      ],
-      "id": "c5268b10afb1",
-      "rank": 92
-    },
-    {
-      "title": "ফরিদপুরে যাত্রীবাহী বাসের সঙ্গে কাভার্ড ভ্যানের সংঘর্ষ, পাঁচজন নিহত",
-      "url": "https://www.prothomalo.com/bangladesh/district/5d2o4uc4ye",
-      "published": "2026-12-08T03:47:10+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/uj6017po/faridpurdh053920261208img-20261208-wa0020.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/5d2o4uc4ye"
-        }
-      ],
-      "id": "d28035caa4a5",
-      "rank": 93
-    },
-    {
-      "title": "কেএনএফের হাতে জিম্মিদের উদ্ধারে সর্বোচ্চ প্রস্তুতি",
-      "url": "https://www.prothomalo.com/bangladesh/district/keenepher-haate-jimmider-uddhaare-srbocc-prstuti",
-      "published": "2026-12-08T03:35:05+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/qwaxa8hs/Capture.PNG",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/keenepher-haate-jimmider-uddhaare-srbocc-prstuti"
-        }
-      ],
-      "id": "cdd233c86c92",
-      "rank": 94
-    },
-    {
-      "title": "অপরাধীদের পৃষ্ঠপোষকদেরও ধরুন",
-      "url": "https://www.prothomalo.com/opinion/editorial/bps3cnwuho",
-      "published": "2026-12-08T03:34:38+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/1029114c-37fd-4c36-a816-595983984828/editorial_5.png",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/opinion/editorial/bps3cnwuho"
-        }
-      ],
-      "id": "92b5d4b6ebab",
-      "rank": 95
-    },
-    {
-      "title": "মানুষ ও প্রকৃতিকে উন্নয়নের কেন্দ্রে আনুন",
-      "url": "https://www.prothomalo.com/opinion/editorial/egjqetchps",
-      "published": "2026-12-08T03:30:55+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2020-10/1d63e6da-a8a2-4b30-a01c-0443c6229cd7/editorial_3.png",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/opinion/editorial/egjqetchps"
-        }
-      ],
-      "id": "e333088f5ba5",
-      "rank": 96
-    },
-    {
-      "title": "তিন বেলা খাবার জুটত না, এখন জেসমিনের আয় মাসে ৩০ হাজার টাকা",
-      "url": "https://www.prothomalo.com/bangladesh/district/nws0w1wycn",
-      "published": "2026-12-08T03:30:00+00:00",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-07/lw6u60zx/rajshahidh109220261207img2026120513083901-1.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/nws0w1wycn"
-        }
-      ],
-      "id": "4c1ba8bc4937",
-      "rank": 97
+      "rank": 100
     },
     {
       "title": "নতুন মহাকাশ টেলিস্কোপে তোলা মহাবিশ্বের প্রথম ছবি প্রকাশ করলো নাসা",
@@ -1473,7 +1518,7 @@
         }
       ],
       "id": "cd3089d445e4",
-      "rank": 98
+      "rank": 101
     },
     {
       "title": "পত্রিকা: 'জিম্মি রেখে স্বতন্ত্র আঞ্চলিক পরিষদ দাবি কেএনএফের'",
@@ -1488,7 +1533,7 @@
         }
       ],
       "id": "505fe99f3be1",
-      "rank": 99
+      "rank": 102
     },
     {
       "title": "ইনফ্লুয়েঞ্জা ভ্যাকসিন কী? চিকিৎসকেরা কেন টিকা নেওয়ার পরামর্শ দেন?",
@@ -1503,7 +1548,7 @@
         }
       ],
       "id": "e64f168ce71c",
-      "rank": 100
+      "rank": 103
     },
     {
       "title": "দলত্যাগ-বিরোধী আইন থাকা সত্ত্বেও ডিলিমিটেশন বিলে 'বিদ্রোহী' এমপিদের ভোট যে কারণে বৈধ",
@@ -1518,7 +1563,7 @@
         }
       ],
       "id": "c65ff3cc7166",
-      "rank": 101
+      "rank": 104
     },
     {
       "title": "কেএনএফ-এর সাথে আলোচনা কীভাবে হচ্ছে, কী জানা যাচ্ছে",
@@ -1533,7 +1578,7 @@
         }
       ],
       "id": "13ed413da306",
-      "rank": 102
+      "rank": 105
     },
     {
       "title": "শেখ হাসিনার দেশে ফেরার প্রশ্নে ভারতের সাথে সমঝোতায় যেতে চায় না বিএনপি সরকার",
@@ -1548,22 +1593,7 @@
         }
       ],
       "id": "9ed094c9446f",
-      "rank": 103
-    },
-    {
-      "title": "সম্রাট শাহজাহান কীভাবে তাজমহল তৈরি করেছিলেন?",
-      "url": "https://www.bbc.com/bengali/articles/crk53rg26y4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T01:47:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8859/live/81bdc3b0-9ac8-11f1-a74b-2f66a3b83590.jpg",
-      "category": "জাতীয়",
-      "sources": [
-        {
-          "name": "BBC বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/crk53rg26y4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "id": "7f1db6a1e3fa",
-      "rank": 104
+      "rank": 106
     }
   ],
   "feed_status": [
